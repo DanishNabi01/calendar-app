@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Team Meeting",
+    "date": "2025-11-07",
+    "time": "10:00 AM",
+    "duration": "1h"
+  },
+  {
+    "title": "Client Presentation",
+    "date": "2025-11-07",
+    "time": "10:30 AM",
+    "duration": "1h"
+  },
+  {
+    "title": "Lunch Break",
+    "date": "2025-11-08",
+    "time": "1:00 PM",
+    "duration": "1h"
+  },
+  {
+    "title": "Doctor Appointment",
+    "date": "2025-11-10",
+    "time": "4:00 PM",
+    "duration": "30m"
+  },
+  {
+    "title": "Project Deadline",
+    "date": "2025-11-12",
+    "time": "11:00 AM",
+    "duration": "2h"
+  }
+]
